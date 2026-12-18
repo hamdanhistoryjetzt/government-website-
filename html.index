@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=800">
+<title>Government of Balochistan - Official Home Page</title>
+<style>
+  /* ===== 1990s TILED BACKGROUND ===== */
+  body {
+    margin: 0;
+    padding: 14px 0;
+    background-color: #0a4a4a;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.07) 0px, rgba(255,255,255,0.07) 2px, transparent 2px, transparent 7px),
+      repeating-linear-gradient(-45deg, rgba(0,0,0,0.18) 0px, rgba(0,0,0,0.18) 2px, transparent 2px, transparent 7px);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 15px;
+  }
+
+  /* ===== PAGE SHELL ===== */
+  .page {
+    width: 780px;
+    margin: 0 auto;
+    background-color: #ffffcc;
+    border: 4px ridge #808080;
+  }
+
+  a { color: #0000cc; }
+  a:visited { color: #551a8b; }
+  a:hover { background-color: #ffff00; }
+
+  /* ===== BLINK (the 90s gift to humanity) ===== */
+  .blink { animation: blinker 0.9s steps(1) infinite; font-weight: bold; color: #ff0000; }
+  @keyframes blinker { 50% { opacity: 0; } }
+
+  /* ===== BEVELED NAV BUTTONS ===== */
+  .navbtn {
+    background-color: #c0c0c0;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+    padding: 4px 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+  }
+  .navbtn a { text-decoration: none; font-weight: bold; color: #000066; }
+  .navbtn a:hover { color: #cc0000; background: transparent; }
+
+  /* ===== FAKE CIRCULAR SEAL ===== */
+  .seal {
+    width: 76px; height: 76px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 34% 30%, #ffeeb0 0%, #d9b93c 55%, #8a6d1b 100%);
+    border: 3px double #6b5310;
+    color: #3d3006;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8px;
+    font-weight: bold;
+    line-height: 1.15;
+    text-align: center;
+    display: table-cell;
+    vertical-align: middle;
+    letter-spacing: 0.5px;
+  }
+
+  /* ===== VISITOR COUNTER ===== */
+  .counter {
+    background-color: #000000;
+    border: 2px inset #808080;
+    color: #33ff33;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    padding: 3px 8px;
+  }
+
+  /* ===== 88x31 BADGES ===== */
+  .badge {
+    width: 88px; height: 31px;
+    border: 1px solid #000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.2;
+    display: inline-table;
+    vertical-align: middle;
+  }
+
+  /* ===== UNDER CONSTRUCTION BAR ===== */
+  .construction {
+    height: 22px;
+    border: 2px solid #000;
+    background-image: repeating-linear-gradient(45deg, #ffcc00 0px, #ffcc00 10px, #000000 10px, #000000 20px);
+    text-align: center;
+  }
+  .construction span {
+    background-color: #ffffff;
+    border: 1px solid #000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 1px 10px;
+    position: relative;
+    top: 2px;
+  }
+
+  /* ===== SECTION HEADINGS ===== */
+  .sect {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #000080;
+    padding: 3px 8px;
+    border-bottom: 2px solid #808080;
+    letter-spacing: 1px;
+  }
+
+  hr { border: none; border-top: 2px solid #808080; border-bottom: 1px solid #ffffff; }
+  .tiny { font-size: 11px; }
+  .maroon { color: #800000; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ============ TOP MARQUEE ============ -->
+  <marquee behavior="scroll" direction="left" scrollamount="4" bgcolor="#000000" style="color:#ffff00; font-family:Arial,sans-serif; font-size:12px; padding:4px 0; border-bottom:2px solid #808080;">
+    &#9670; WELCOME TO THE OFFICIAL HOME PAGE OF THE GOVERNMENT OF BALOCHISTAN &#9670; SITE LAST UPDATED 14 AUGUST 1998 &#9670; PLEASE BOOKMARK THIS PAGE &#9670; BEST EXPERIENCED AT 800x600 RESOLUTION &#9670; NOW AVAILABLE IN ENGLISH ONLY &#9670;
+  </marquee>
+
+  <!-- ============ HEADER BANNER ============ -->
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#000080">
+    <tr>
+      <td width="90" align="center" valign="middle" style="padding:10px 6px;">
+        <div class="seal">GOVT<br>OF<br>BALOCHISTAN</div>
+      </td>
+      <td align="center" valign="middle">
+        <font face="Arial Black, Arial, Helvetica" size="6" color="#FFCC00">
+          <b>GOVERNMENT OF BALOCHISTAN</b>
+        </font>
+        <br>
+        <font face="Arial, Helvetica" size="3" color="#FFFFFF">
+          <i>Official Information Server &nbsp;&#8226;&nbsp; Quetta, Pakistan</i>
+        </font>
+        <br>
+        <font face="Arial, Helvetica" size="1" color="#99CCFF">
+          (This is a demonstration page. It is not an official government website.)
+        </font>
+      </td>
+      <td width="90" align="center" valign="middle" style="padding:10px 6px;">
+        <div class="seal">EST.<br>1947<br>&#9733;<br>QUETTA</div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- ============ HORIZONTAL NAV BAR ============ -->
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#c0c0c0">
+    <tr>
+      <td align="center" style="padding:3px 0;">
+        <font face="Arial" size="2">
+          <b>
+          <a href="#top">HOME</a> &nbsp;|&nbsp;
+          <a href="#notice">NOTICE BOARD</a> &nbsp;|&nbsp;
+          <a href="#depts">DEPARTMENTS</a> &nbsp;|&nbsp;
+          <a href="#forms">FORMS &amp; DOWNLOADS</a> &nbsp;|&nbsp;
+          <a href="#contact">CONTACT US</a> &nbsp;|&nbsp;
+          <a href="#guestbook">GUESTBOOK</a>
+          </b>
+        </font>
+      </td>
+    </tr>
+  </table>
+
+  <!-- ============ BODY: SIDEBAR + MAIN ============ -->
+  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+    <tr>
+
+      <!-- ---------- LEFT SIDEBAR ---------- -->
+      <td width="168" valign="top" bgcolor="#e8e8d0" style="border-right:2px solid #808080; padding:8px 6px;">
+
+        <font face="Arial" size="2" color="#800000"><b>&#9658; MAIN MENU</b></font>
+        <hr>
+
+        <table width="100%" cellpadding="0" cellspacing="3" border="0">
+          <tr><td class="navbtn"><a href="#top">&#9658; Home Page</a></td></tr>
+          <tr><td class="navbtn"><a href="#notice">&#9658; Notice Board</a></td></tr>
+          <tr><td class="navbtn"><a href="#depts">&#9658; Departments</a></td></tr>
+          <tr><td class="navbtn"><a href="#forms">&#9658; Forms &amp; Downloads</a></td></tr>
+          <tr><td class="navbtn"><a href="#contact">&#9658; Contact Us</a></td></tr>
+          <tr><td class="navbtn"><a href="#guestbook">&#9658; Guestbook</a></td></tr>
+          <tr><td class="navbtn"><a href="#sitemap">&#9658; Site Index</a></td></tr>
+        </table>
+
+        <br>
+        <font face="Arial" size="2" color="#800000"><b>&#9658; SEARCH SITE</b></font>
+        <hr>
+        <form onsubmit="return false;">
+          <input type="text" size="14" value="" style="font-family:Arial; font-size:11px; border:2px inset #808080;">
+          <br>
+          <input type="button" value="  GO  " style="font-family:Arial; font-size:11px; font-weight:bold; background:#c0c0c0; border:2px outset #fff; margin-top:4px;">
+        </form>
+
+        <br>
+        <center>
+          <font face="Arial" size="1" color="#000080"><b>YOU ARE VISITOR NUMBER</b></font><br>
+          <span class="counter">0041928</span><br>
+          <font face="Arial" size="1" color="#666666">since 01 Jan 1997</font>
+        </center>
+
+        <br>
+        <center>
+          <span class="badge" style="background:#000080; color:#ffff00;">
+            BEST<br>VIEWED IN<br>NETSCAPE 4.0
+          </span>
+        </center>
+        <br>
+        <center>
+          <span class="badge" style="background:#c0c0c0; color:#000;">
+            MADE WITH<br>NOTEPAD<br>&#9733; 1998 &#9733;
+          </span>
+        </center>
+
+      </td>
+
+      <!-- ---------- MAIN CONTENT ---------- -->
+      <td valign="top" style="padding:10px 12px;">
+
+        <!-- NOTICE BOARD -->
+        <a name="notice"></a>
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; NOTICE BOARD</td></tr>
+        </table>
+        <table width="100%" cellpadding="8" cellspacing="0" border="1" bordercolor="#cc0000" bgcolor="#fffde0" style="border-style:solid;">
+          <tr>
+            <td>
+              <font size="2" face="Arial">
+                <b class="maroon">&#9679; PUBLIC HOLIDAY:</b> All government offices will remain closed on
+                <b>14 August</b> and <b>25 December</b>. Normal office timings are
+                <b>8:00 AM &ndash; 2:30 PM</b>, Monday to Friday.
+                <br><br>
+                <b class="maroon">&#9679; TENDER NOTICE:</b> Sealed tenders are invited for the
+                repair of the Provincial Secretariat roof. Last date for submission:
+                <b>30 September 1998</b>. Please see Forms &amp; Downloads section.
+                <br><br>
+                <b class="maroon">&#9679; IMPORTANT:</b> This website is currently
+                <span class="blink">UNDER CONSTRUCTION</span> &mdash; some links may not work yet.
+                Kindly bear with us.
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- WHAT'S NEW -->
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; WHAT'S NEW ON THIS SITE</td></tr>
+        </table>
+        <table width="100%" cellpadding="6" cellspacing="0" border="1" bordercolor="#808080" style="border-style:solid;" bgcolor="#ffffff">
+          <tr>
+            <td>
+              <font face="Arial" size="2">
+                <ul style="margin:4px 0 4px 18px; padding:0;">
+                  <li>
+                    <span class="blink">NEW!</span>
+                    <a href="#depts">Department of Public Health Engineering</a> page added.
+                    <font size="1" color="#666">(12 Aug 1998)</font>
+                  </li>
+                  <li>
+                    <span class="blink">NEW!</span>
+                    Application form for <a href="#forms">No Objection Certificate</a>
+                    now available for download (.doc, 42 KB).
+                    <font size="1" color="#666">(05 Aug 1998)</font>
+                  </li>
+                  <li>
+                    District profiles for <a href="#depts">Quetta, Sibi &amp; Kalat</a> updated.
+                    <font size="1" color="#666">(28 Jul 1998)</font>
+                  </li>
+                  <li>
+                    <a href="#guestbook">Guestbook</a> is now open. Please sign it!
+                    <font size="1" color="#666">(19 Jul 1998)</font>
+                  </li>
+                </ul>
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- DEPARTMENTS -->
+        <a name="depts"></a>
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; GOVERNMENT DEPARTMENTS (ONLINE)</td></tr>
+        </table>
+        <table width="100%" cellpadding="8" cellspacing="0" border="1" bordercolor="#808080" style="border-style:solid;" bgcolor="#ffffff">
+          <tr>
+            <td valign="top" width="50%">
+              <font face="Arial" size="2">
+                <b>&#9642; Administrative</b>
+                <ul style="margin:4px 0 10px 18px; padding:0;">
+                  <li><a href="#">Chief Secretary's Office</a></li>
+                  <li><a href="#">Services &amp; General Administration</a></li>
+                  <li><a href="#">Finance Department</a></li>
+                  <li><a href="#">Planning &amp; Development</a></li>
+                  <li><a href="#">Home Department</a></li>
+                </ul>
+                <b>&#9642; Social Sector</b>
+                <ul style="margin:4px 0 0 18px; padding:0;">
+                  <li><a href="#">Education Department</a></li>
+                  <li><a href="#">Health Department</a></li>
+                  <li><a href="#">Social Welfare</a></li>
+                </ul>
+              </font>
+            </td>
+            <td valign="top" width="50%">
+              <font face="Arial" size="2">
+                <b>&#9642; Development &amp; Infrastructure</b>
+                <ul style="margin:4px 0 10px 18px; padding:0;">
+                  <li><a href="#">Public Health Engineering</a></li>
+                  <li><a href="#">Communications &amp; Works</a></li>
+                  <li><a href="#">Irrigation Department</a></li>
+                  <li><a href="#">Agriculture Department</a></li>
+                  <li><a href="#">Mines &amp; Mineral Development</a></li>
+                </ul>
+                <b>&#9642; Other</b>
+                <ul style="margin:4px 0 0 18px; padding:0;">
+                  <li><a href="#">Police Department</a></li>
+                  <li><a href="#">Forest &amp; Wildlife</a></li>
+                </ul>
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- FORMS & DOWNLOADS -->
+        <a name="forms"></a>
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; FORMS &amp; DOWNLOADS</td></tr>
+        </table>
+        <table width="100%" cellpadding="6" cellspacing="0" border="1" bordercolor="#808080" style="border-style:solid;" bgcolor="#ffffff">
+          <tr>
+            <td>
+              <font face="Arial" size="2">
+                <table cellpadding="3" cellspacing="0" border="0" width="100%">
+                  <tr>
+                    <td><font face="Arial" size="2">&#128196; NOC Application Form</font></td>
+                    <td align="right"><font face="Arial" size="2"><a href="#">[ .DOC &ndash; 42 KB ]</a></font></td>
+                  </tr>
+                  <tr>
+                    <td><font face="Arial" size="2">&#128196; Tender Submission Form</font></td>
+                    <td align="right"><font face="Arial" size="2"><a href="#">[ .DOC &ndash; 18 KB ]</a></font></td>
+                  </tr>
+                  <tr>
+                    <td><font face="Arial" size="2">&#128196; Pension Claim Form</font></td>
+                    <td align="right"><font face="Arial" size="2"><a href="#">[ .DOC &ndash; 27 KB ]</a></font></td>
+                  </tr>
+                  <tr>
+                    <td><font face="Arial" size="2">&#128196; Department Directory 1998</font></td>
+                    <td align="right"><font face="Arial" size="2"><a href="#">[ .TXT &ndash; 9 KB ]</a></font></td>
+                  </tr>
+                </table>
+                <br>
+                <font size="1" color="#666666">
+                  <i>Please note: forms are provided in Microsoft Word 6.0 format.
+                  Right-click and choose "Save Link As".</i>
+                </font>
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- UNDER CONSTRUCTION -->
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; UNDER CONSTRUCTION</td></tr>
+        </table>
+        <table width="100%" cellpadding="10" cellspacing="0" border="1" bordercolor="#808080" style="border-style:solid;" bgcolor="#ffffff">
+          <tr>
+            <td align="center">
+              <div class="construction"><span>UNDER CONSTRUCTION &mdash; PLEASE PARDON OUR DUST</span></div>
+              <br>
+              <font face="Arial" size="2">
+                The following sections are being prepared and will be uploaded shortly:
+              </font>
+              <br><br>
+              <font face="Arial" size="2" color="#800000">
+                <b>
+                &#9675; District Profiles &nbsp;&#9675; Budget Documents &nbsp;&#9675; Photo Gallery<br>
+                &#9675; Recruitment Notices &nbsp;&#9675; Urdu Version of this Site
+                </b>
+              </font>
+              <br><br>
+              <font face="Arial" size="1" color="#666666">
+                (Please check back soon. This page is maintained by the Webmaster.)
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- CONTACT -->
+        <a name="contact"></a>
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; CONTACT INFORMATION</td></tr>
+        </table>
+        <table width="100%" cellpadding="8" cellspacing="0" border="1" bordercolor="#808080" style="border-style:solid;" bgcolor="#fffff0">
+          <tr>
+            <td>
+              <font face="Arial" size="2">
+                <b>Webmaster, Government of Balochistan</b><br>
+                Provincial Secretariat, Quetta, Balochistan, Pakistan<br>
+                Telephone: &nbsp;+92 (0) 81 - 000 0000<br>
+                Fax: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+92 (0) 81 - 000 0001<br>
+                E-mail: &nbsp;&nbsp;&nbsp;<a href="mailto:webmaster@balochistan.gov.example">webmaster@balochistan.gov.example</a>
+                <br><br>
+                <font size="1" color="#666666">
+                  <i>Office hours: 8:00 AM to 2:30 PM (Monday &ndash; Friday)</i>
+                </font>
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- GUESTBOOK -->
+        <a name="guestbook"></a>
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr><td class="sect">&#9658; GUESTBOOK</td></tr>
+        </table>
+        <table width="100%" cellpadding="8" cellspacing="0" border="1" bordercolor="#808080" style="border-style:solid;" bgcolor="#ffffff">
+          <tr>
+            <td>
+              <font face="Arial" size="2">
+                <b>Mr. A. Khan</b> from Karachi wrote:<br>
+                <i>"Very informative site. The download section was very helpful. Please add
+                more district maps."</i> &nbsp;<font size="1" color="#666">(11 Aug 1998)</font>
+                <hr>
+                <b>Miss S. Ahmed</b> from Quetta wrote:<br>
+                <i>"Nice page but it takes a long time to load on my 28.8k modem. Please
+                reduce the size of the pictures."</i> &nbsp;<font size="1" color="#666">(03 Aug 1998)</font>
+                <br><br>
+                <a href="#">&#9658; Sign the Guestbook</a> &nbsp;|&nbsp; <a href="#">&#9658; View all entries</a>
+              </font>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+        <center>
+          <font face="Arial" size="2">
+            <b>[ <a href="#top">Back to Top</a> ]</b>
+          </font>
+        </center>
+        <br>
+
+      </td>
+    </tr>
+  </table>
+
+  <!-- ============ FOOTER ============ -->
+  <table width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#000080">
+    <tr>
+      <td align="center">
+        <font face="Arial" size="2" color="#FFCC00">
+          <b>&#9670; GOVERNMENT OF BALOCHISTAN &#9670; OFFICIAL WEB SERVER &#9670;</b>
+        </font>
+        <br><br>
+        <font face="Arial" size="1" color="#FFFFFF">
+          This site is best viewed with <b>Netscape Navigator 4.0</b> or higher at
+          <b>800 x 600</b> resolution with 256 colours.<br>
+          Last updated: 14 August 1998 &nbsp;|&nbsp;
+          Webmaster: <a href="mailto:webmaster@balochistan.gov.example" style="color:#99CCFF;">webmaster@balochistan.gov.example</a>
+          <br><br>
+          <i>This is a fictional demonstration page created for design purposes only.
+          It is not affiliated with any government.</i>
+          <br><br>
+          &#169; 1997&ndash;1998. All rights reserved.
+        </font>
+        <br><br>
+        <span class="badge" style="background:#c0c0c0; color:#000080;">
+          POWERED BY<br>PENTIUM 133<br>&amp; NOTEPAD
+        </span>
+        &nbsp;
+        <span class="badge" style="background:#008080; color:#ffffff;">
+          HTML 3.2<br>VALIDATED<br>&#10004; OK
+        </span>
+      </td>
+    </tr>
+  </table>
+
+  <!-- ============ BOTTOM MARQUEE ============ -->
+  <marquee behavior="alternate" direction="right" scrollamount="3" bgcolor="#c0c0c0" style="color:#000080; font-family:Arial,sans-serif; font-size:11px; padding:3px 0; border-top:2px solid #808080;">
+    &#9733; THANK YOU FOR VISITING &#9733; PLEASE SIGN OUR GUESTBOOK &#9733; TELL YOUR FRIENDS ABOUT THIS SITE &#9733;
+  </marquee>
+
+</div>
+
+</body>
+</html>
